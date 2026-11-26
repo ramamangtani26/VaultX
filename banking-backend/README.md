@@ -1,4 +1,4 @@
-# Banking System: Spring Boot Backend + Web Frontend
+# VaultX: Spring Boot Backend + Web Frontend
 
 REST API version of the Java Swing Banking System (accounts, deposit, withdraw, transaction history, JWT login).
 
