@@ -1,6 +1,6 @@
-# Banking Management System
+# VaultX — Secure Banking & Transaction System
 
-A full-stack Banking Management System built to manage banking operations through a web-based interface, with secure authentication and persistent database storage.
+A full-stack banking application built with Java Spring Boot, Spring Security, JWT authentication, and PostgreSQL to manage banking operations through a web-based interface.
 
 <p align="center">
   <a href="https://bms-coral.vercel.app/"><strong>🚀 Live Demo</strong></a>
@@ -8,15 +8,15 @@ A full-stack Banking Management System built to manage banking operations throug
 
 ## Overview
 
-The Banking Management System is a full-stack web application designed to simplify essential banking operations. It uses a Spring Boot backend to handle business logic and REST APIs, JWT-based authentication to secure access, and PostgreSQL to store application data.
+VaultX is a full-stack banking application designed to simplify essential banking operations. It uses a Spring Boot backend to handle business logic and REST APIs, JWT-based authentication to secure access, and PostgreSQL for persistent data storage.
 
 ## Key Features
 
 - **Secure Authentication:** Login system with JWT-based authentication.
 - **Account Management:** Create and manage bank accounts.
-- **Deposit Operations:** Add money to an account.
-- **Withdrawal Operations:** Withdraw money from an account.
-- **Transaction Management:** Maintain transaction records.
+- **Deposit Operations:** Deposit money into accounts.
+- **Withdrawal Operations:** Withdraw money from accounts.
+- **Transaction Management:** Maintain transaction records and history.
 - **Database Persistence:** Store application data using PostgreSQL.
 - **RESTful APIs:** Connect the frontend with backend services.
 
@@ -49,7 +49,7 @@ PostgreSQL Database (Neon)
 ## Project Structure
 
 ```text
-Banking-Management-System/
+VaultX/
 │
 ├── banking-backend/
 │   ├── frontend/
@@ -83,13 +83,13 @@ Banking-Management-System/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/ramamangtani26/Banking-Management-System.git
+git clone https://github.com/ramamangtani26/VaultX.git
 ```
 
 2. Navigate to the backend project:
 
 ```bash
-cd Banking-Management-System/banking-backend
+cd VaultX/banking-backend
 ```
 
 3. Configure your database and application environment variables.
@@ -119,4 +119,4 @@ mvn spring-boot:run
 
 ---
 
-*Developed as a full-stack software engineering project to explore backend development, authentication, database integration, and application deployment.*
+Developed as a full-stack software engineering project to explore backend development, authentication, database integration, and application deployment.
